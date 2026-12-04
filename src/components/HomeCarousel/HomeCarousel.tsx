@@ -9,7 +9,7 @@ import 'swiper/css/pagination';
 
 import './HomeCarousel.css';
 
-import banner1 from '../../assets/1-Bienvenidos-tomasinos-26-1_Banner-plataforma_new.jpg';
+import banner1 from '../../assets/1-Bienvenidos-tomasinos-26-2_Banner-plataforma_new 2.jpg';
 import banner2 from '../../assets/Banner-Bienestar-Integral_Web_new.jpg';
 import banner3 from '../../assets/4-Mesa-de-ayuda-Soporte-programas-virtuales_Web_New.jpg';
 import flechaCampus from '../../assets/flechaCampus-2-01.png';
